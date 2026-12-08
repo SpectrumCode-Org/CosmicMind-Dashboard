@@ -77,3 +77,22 @@ Redes corporativas ou institucionais possuem firewalls que podem bloquear a cone
 * **Back-end:** [FastAPI](https://fastapi.tiangolo.com/), [Pydantic](https://www.google.com/search?q=https://docs.pydantic.dev/).
 * **Banco de Dados:** [MongoDB Atlas](https://www.mongodb.com/cloud/atlas).
 * **Segurança:** [Bcrypt](https://pypi.org/project/bcrypt/) para hashing de senhas.
+
+---
+
+## Equipe Spectrum
+
+* Angelo Souza
+* Eduarda Belles
+* Ellen Gouveia
+* Luana Monteiro
+* Luigi França
+* Raiza Antoneli
+* Takeshi Aoki
+* Zeus Machado
+
+---
+
+## Licença
+
+Este projeto está licenciado sob a licença MIT. Consulte o arquivo [LICENSE](./LICENSE) para mais detalhes.
